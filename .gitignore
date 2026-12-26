@@ -179,3 +179,7 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+# Local app user data and temporary OS / Tableau files
+data/processed/designiq_uploaded_analyses.csv
+.DS_Store
+*.twbr

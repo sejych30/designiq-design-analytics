@@ -1,0 +1,4 @@
+text_density,designs,avg_performance_score,avg_readability_score,avg_accessibility_score
+Low,980,69.84,81.68,80.13
+Medium,1015,65.51,75.0,76.73
+High,1005,48.45,62.73,66.7
